@@ -1,0 +1,15 @@
+[package]
+name = "jump-back-hash"
+version = "0.1.0"
+edition = "2024"
+description = "JumpBackHash consistent hash algorithm — uniformly distributes keys across buckets with minimal remapping when the bucket count changes"
+readme = "README.md"
+license = "MIT OR Apache-2.0"
+keywords = ["consistent-hashing", "distributed-systems", "hash", "buckets"]
+categories = ["algorithms", "data-structures"]
+
+[dependencies]
+rand_core = "0.5"
+
+[dev-dependencies]
+rand_core = { version = "0.5", features = ["getrandom"] }
